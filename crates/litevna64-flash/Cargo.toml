@@ -1,0 +1,20 @@
+[package]
+name = "litevna64-flash"
+description = "Firmware flash tool for the LiteVNA64"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+iced = { workspace = true }
+rfd = { workspace = true }
+serialport = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+proptest = { workspace = true }
