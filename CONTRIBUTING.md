@@ -39,8 +39,11 @@ Signed-off-by: Jane Doe <jane@example.org>
 `git commit -s` adds it for you. With the sign-off you certify the
 [Developer Certificate of Origin 1.1](DCO) for that commit, which records
 that you agreed to the terms above. Pull requests with commits that are not
-signed off cannot be merged. To sign off commits you already made, run
-`git rebase --signoff master` (or the branch you started from) and force-push.
+signed off cannot be merged; the "DCO" check on the pull request shows
+which ones. To sign off commits you already made, either run
+`git rebase --signoff master` (or the branch you started from) and
+force-push, or add one remediation commit that signs them off, as the
+details of the "DCO" check explain.
 
 You may use a pseudonym you are commonly known by, and the GitHub
 `noreply` address of your account instead of a private email address.
