@@ -1,0 +1,14 @@
+# Settings for the DCO GitHub app (https://github.com/apps/dco), which
+# checks that every commit in a pull request is signed off; see
+# CONTRIBUTING.md and DCO.
+
+# Contributors who forgot a sign-off may fix it by adding a commit that
+# signs off the earlier ones, instead of rewriting their commits.
+allowRemediationCommits:
+  individual: true
+  # Signing off commits on behalf of someone else is not allowed.
+  thirdParty: false
+
+# Organization members need a sign-off too.
+require:
+  members: true
