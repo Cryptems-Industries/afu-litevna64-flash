@@ -1,2 +1,4 @@
 /target
 /libs/rustrules
+# Personal Claude Code settings (local permissions, paths); shared ones live in .claude/settings.json
+/.claude/settings.local.json
